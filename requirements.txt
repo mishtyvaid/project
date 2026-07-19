@@ -1,0 +1,9 @@
+flask
+flask-cors
+pdfplumber
+spacy
+pandas
+scikit-learn
+nltk
+matplotlib
+gunicorn

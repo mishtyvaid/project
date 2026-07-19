@@ -1,0 +1,16 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:system",
+            "packageManager": "ms-python.python:pip"
+        }
+    ],
+    "liveServer.settings.ignoreFiles": [
+        ".vscode/**",
+        "**/uploads/**",
+        "**/__pycache__/**",
+        "**/data/**",
+        "**/models/**"
+    ]
+}
